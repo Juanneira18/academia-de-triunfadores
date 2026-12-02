@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en" data-bs-theme="light">
+
+<head>
+    <title>academia triunfadores</title>
+    <!-- Required meta tags -->
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="css/galeria.css">
+
+    <!-- Bootstrap CSS v5.3.8 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css">
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg bg-dark navbar-dark fixed-top">
+      <div class="container-fluid">
+        <a class="navbar-brand" href="#"><img src="img/logo-craneo-ilustracion-logotipo-cruz_43623-1524.png" alt="" width="50px"></a>
+        
+        <!-- Botón del menú hamburguesa (Usa offcanvas) -->
+        <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- Panel lateral Offcanvas (Sustituye a dialog) -->
+        <div class="offcanvas offcanvas-start text-bg-dark" tabindex="-1" id="navbarNav" aria-labelledby="navbarNavLabel">
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="navbarNavLabel">Menu</h5>
+            <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+          </div>
+          <div class="offcanvas-body">
+            <ul class="navbar-nav justify-content-end flex-grow-1 pe-3">
+              <li class="nav-item">
+                <a class="nav-link" aria-current="page" href="index.html">INICIO</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link " href="nosotros.html">NOSOTROS</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="galeria.html">GALERIA</a>
+              </li>
+              <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle active" href="#" role="button" data-bs-toggle="dropdown">SERVICIOS</a>
+                  <ul class="dropdown-menu">
+                      <li><a class="dropdown-item" href="admin.html">admin</a></li>
+                      <li><a class="dropdown-item" href="login.html">Login</a></li>
+                      <li><a class="dropdown-item" href="contactos.html">Contactos</a></li>
+                 </ul>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </nav>
+    <div class="mapa mt-5 pt-2">
+      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3901.964347020713!2d-77.03312502516201!3d-12.045974088190711!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9105c8b5d5aa7eb1%3A0x16061e0b481e22aa!2sPlaza%20Mayor%20de%20Lima!5e0!3m2!1ses-419!2spe!4v1794881768592!5m2!1ses-419!2spe" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+    </div>
+
+    <div class="contactos my-2">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-8">
+            <img src="img/banner2.png" alt="" class="w-100 h-100  object-fit-cover">
+          </div>
+          <div class="col-lg-4">
+            <div class="card">
+              <div class="card-body">
+              <form action="envio.php" method="post">
+                <p>apellidos y nombres</p>
+                <input type="text" name="nombres" class="form-control" placeholder="ingrese tu aburrido nombre">
+                <br>
+                <p>direccion</p>
+                <input type="text" name="direction" class="form-control" placeholder="ingrese tu direccion para ir a visitarte....">
+                <br>
+                <p>correo</p>
+                <input type="text" name="correo" class="form-control" placeholder="ingrese tu correo bien escrito, maldito....">
+                <br>
+                <p>comentarios</p>
+                <textarea name="comentarios" id="" cols="30" class="form-control"></textarea>
+                <br>
+                <button class="form-control bg-dark text-white">ENVIAR</button>
+              </form>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    
+    <div class="social bg-dark py-5">
+      <div class="redes text-white text-center" style="font-size: 30px;">
+        <i class="bi bi-airplane-engines-fill"></i>
+        <i class="bi bi-facebook m-3"></i>
+        <i class="bi bi-youtube"></i>
+        <i class="bi bi-instagram m-3"></i>
+        <i class="bi bi-twitter"></i>
+        <i class="bi bi-dribbble m-3"></i>
+        <i class="bi bi-android2"></i>
+        <i class="bi bi-rocket-takeoff-fill m-3"></i>
+        <i class="bi bi-person-workspace "></i>
+      </div>
+    </div>
+
+
+    <footer class="bg-dark text-white py-3">
+        <div class="container">
+          <p class="text-center">todos los derechos reservados a &copy;juan neira espinoza y todos los colaboradores.</p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JavaScript Bundle (includes Popper) -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous">
+      </script>
+
+      <script src="https://code.jquery.com/jquery-3.7.1.js" integrity="sha256-eKhayi8LEQwp4NKxN+CfCh+3qOVUtJn3QNZ0TciWLP4=" crossorigin="anonymous"></script>
+
+</body>
+
+</html>

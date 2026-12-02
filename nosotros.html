@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="en" data-bs-theme="light">
+
+<head>
+    <title>academia triunfadores</title>
+    <!-- Required meta tags -->
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <!-- Bootstrap CSS v5.3.8 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous" />
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg bg-dark navbar-dark fixed-top">
+      <div class="container-fluid">
+        <a class="navbar-brand" href="#"><img src="img/logo.png" alt="" width="50px" id="logo"></a>
+        
+        <!-- Botón del menú hamburguesa (Usa offcanvas) -->
+        <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- Panel lateral Offcanvas (Sustituye a dialog) -->
+        <div class="offcanvas offcanvas-start text-bg-dark" tabindex="-1" id="navbarNav" aria-labelledby="navbarNavLabel">
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="navbarNavLabel">Menu</h5>
+            <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+          </div>
+          <div class="offcanvas-body">
+            <ul class="navbar-nav justify-content-end flex-grow-1 pe-3">
+              <li class="nav-item">
+                <a class="nav-link" aria-current="page" href="index.html">INICIO</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link active" href="nosotros.html">NOSOTROS</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="galeria.html">GALERIA</a>
+              </li>
+              <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">SERVICIOS</a>
+                  <ul class="dropdown-menu">
+                      <li><a class="dropdown-item" href="admin.html">admin</a></li>
+                      <li><a class="dropdown-item" href="login.html">Login</a></li>
+                      <li><a class="dropdown-item" href="contactos.html">Contactos</a></li>
+                 </ul>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+      </div>
+    </nav>
+    <!-- carousel de bootstrap -->
+    <div id="carouselExampleCaptions" class="carousel slide mt-5" >
+  <div class="carousel-indicators">
+    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1" aria-label="Slide 2"></button>
+    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2" aria-label="Slide 3"></button>
+  </div>
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="img/banner1.png" class="d-block w-100" alt="...">
+      <div class="carousel-caption d-none d-md-block">
+        <h5>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Laudantium eius rem recusandae quia ut placeat eum delectus. Dolorem laudantium, aliquid praesentium inventore sint illo, eaque laboriosam, ducimus et molestias explicabo?</h5>
+        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Veniam optio dicta odio ipsum voluptatibus officiis laudantium quos temporibus ut illum, blanditiis officia explicabo eligendi assumenda, maiores iusto sapiente recusandae aut.
+        Amet voluptatum tempora vitae optio architecto debitis nam expedita tenetur. Laudantium reiciendis dolores maiores expedita esse facere perferendis porro iusto sint, beatae neque modi ut fuga, earum possimus reprehenderit nulla!</p>
+      </div>
+    </div>
+    <div class="carousel-item">
+      <img src="img/banner2.png" class="d-block w-100" alt="...">
+      <div class="carousel-caption d-none d-md-block">
+        <h5>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Neque eligendi eum accusantium natus sit in exercitationem doloribus iusto dolorem libero obcaecati possimus nisi provident voluptas magnam commodi nulla, amet esse?</h5>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Asperiores optio aspernatur in temporibus ab sit eaque vero! Deserunt deleniti molestias, consequatur perspiciatis laudantium, similique cupiditate at, excepturi minus quam illo..</p>
+      </div>
+    </div>
+    <div class="carousel-item">
+      <img src="img/banner3.png"  class="d-block w-100" alt="banda regurgitation">
+      <div class="carousel-caption d-none d-md-block">
+        <h5>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Aspernatur quaerat perspiciatis similique repellat rem dignissimos reprehenderit perferendis odio laudantium distinctio, voluptas molestiae cumque quod iste incidunt provident deserunt mollitia soluta.</h5>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, magni tempore. Adipisci sequi facilis rem eius accusantium atque quis eaque suscipit voluptates voluptatem, aut voluptas dicta sint sed, nemo eveniet.</p>
+      </div>
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+
+    <header class="my-5">
+      <div class="container">
+      <img src="img/Koala.jpg" alt="" width="600px" class="d-block m-auto" style="max-width: 100%;">
+      <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Laboriosam repudiandae quas illo nostrum quo sit, sed eaque esse rem animi enim, rerum perspiciatis! Ad accusamus eveniet excepturi, ipsa quae dignissimos?
+      Consequatur accusamus cupiditate voluptates eos eligendi iste perferendis, officia dolorem sunt et non in recusandae distinctio hic. Suscipit aut reprehenderit qui quae sequi, odit doloribus nihil officia velit ad nam!</p>
+      </div>
+      <main class="my-5">
+        <div class="container">
+          <div class="accordion accordion-flush" id="accordionFlushExample">
+            <div class="accordion-item">
+              <h2 class="accordion-header">
+                <button class="accordion-button collapsed bg-dark text-white" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseOne" aria-expanded="false" aria-controls="flush-collapseOne">
+                  RAZON #1
+                </button>
+              </h2>
+              <div id="flush-collapseOne" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
+                <div class="accordion-body">estudia.</div>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <h2 class="accordion-header">
+                <button class="accordion-button collapsed bg-primary text-white" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseTwo" aria-expanded="false" aria-controls="flush-collapseTwo">
+                  RAZON #2
+                </button>
+              </h2>
+              <div id="flush-collapseTwo" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
+                <div class="accordion-body">enserio, haslo.</div>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <h2 class="accordion-header">
+                <button class="accordion-button collapsed bg-warning text-dark" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseThree" aria-expanded="false" aria-controls="flush-collapseThree">
+                  RAZON #3
+                </button>
+              </h2>
+              <div id="flush-collapseThree" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
+                <div class="accordion-body">o me encargare de ti.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </main>
+    </header>
+    <main>
+     
+          </div>
+        </div>
+      </div>
+    </main>
+    <footer class="bg-dark text-white py-2 mt-5">
+        <div class="container">
+          <p class="text-center">todos los derechos reservados &copy; a juan neira espinoza y todos los colaboradores.</p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JavaScript Bundle (includes Popper) -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous">
+      </script>
+
+      <script src="https://code.jquery.com/jquery-3.7.1.js" integrity="sha256-eKhayi8LEQwp4NKxN+CfCh+3qOVUtJn3QNZ0TciWLP4=" crossorigin="anonymous"></script>
+      <script src="https://unpkg.com/scrollreveal"></script>
+
+      <script>
+      window.sr= ScrollReveal(),
+      sr.reveal('#logo', {
+        delay: 375,
+        duration: 500,
+        reset: true
+      });
+      sr.reveal('.navbar-nav', {
+        duration: 1000,
+        origin:"left",
+        distance:"500px"
+      });
+
+      sr.reveal('#carouselExampleCaptions', {
+        duration: 2000,
+        origin:"top",
+        distance:"600px"
+      });
+
+      sr.reveal('header', {
+        duration: 3000,
+        origin:"bottom",
+        distance:"500px"
+      });
+      </script>
+
+</body>
+
+</html>
